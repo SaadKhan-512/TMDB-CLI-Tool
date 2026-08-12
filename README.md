@@ -43,8 +43,6 @@ TMDB CLI tool/
 
 This project uses the **TMDB API** to get movie information.
 
-> Keep your TMDB API key private and never upload it to GitHub.
-
 ## Purpose
 
 This project was created to practice **Python, APIs, JSON data, CLI arguments, and error handling**.
